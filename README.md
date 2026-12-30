@@ -1,5 +1,7 @@
 # Space Zap
 
+[DNA Design Reference](docs/dna-design-reference.md) — reusable software and hardware techniques.
+
 A byte-exact Z80 reverse-engineering project for **Space Zap** (Midway, 1980), built on an **indexed-token TERSE interpreter** and native Z80 routines.
 
 ![Space Zap marquee](images/space-zap-34209-marquee.jpg)
